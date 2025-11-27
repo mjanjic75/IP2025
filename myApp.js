@@ -1,0 +1,1 @@
+// One example of Fetch API, if we have enough time ;)
